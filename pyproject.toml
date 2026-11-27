@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x-memo-cards"
+version = "0.1.0"
+description = "High-density 2-page X (Twitter) memo & video takeaway card generator optimized for dwell time and bookmarks."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10.0.0",
+]
+
+[project.scripts]
+x-memo = "x_memo.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["x_memo*"]
