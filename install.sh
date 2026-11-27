@@ -6,7 +6,9 @@ SKILL_SRC="$REPO_DIR/skills/x-memo-cards"
 SKILL_NAME="x-memo-cards"
 
 echo "==> Installing x-memo-cards Python package (editable)..."
-python3 -m pip install -e "$REPO_DIR" --quiet || python3 -m pip install --user -e "$REPO_DIR" --quiet
+python3 -m pip install -e "$REPO_DIR" --quiet 2>/dev/null \
+  || python3 -m pip install --break-system-packages -e "$REPO_DIR" --quiet 2>/dev/null \
+  || python3 -m pip install --user --break-system-packages -e "$REPO_DIR" --quiet
 
 install_skill() {
   local target_root="$1"
