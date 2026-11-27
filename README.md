@@ -26,7 +26,7 @@
 ## 一键安装（支持 Antigravity / Claude Code / Codex）
 
 ```bash
-git clone https://github.com/Nicebeaf/x-memo-cards.git
+git clone https://github.com/FizzEat/x-memo-cards.git
 cd x-memo-cards
 ./install.sh
 ```
