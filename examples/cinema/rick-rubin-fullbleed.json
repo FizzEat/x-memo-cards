@@ -1,0 +1,22 @@
+{
+  "theme": "fullbleed",
+  "look": "kodak-500t",
+  "font": "serif",
+  "image": "assets/rick-rubin-clean.jpg",
+  "frame_time": 35.08,
+  "start_time": 23.12,
+  "end_time": 48.04,
+  "show": "Huberman Lab",
+  "episode": "EP.104",
+  "speaker": "Rick Rubin",
+  "speaker_role": "On Creativity",
+  "footer_tag": "A24 Editorial Style",
+  "lines": [
+    "~休伯曼说创造力很难捕捉~",
+    "里克把创意比作==一片云==",
+    "此刻看见一种形状",
+    "下一刻它可能已经改变",
+    "再晚一些，==甚至会消失=="
+  ],
+  "output": "rick-rubin-fullbleed.png"
+}

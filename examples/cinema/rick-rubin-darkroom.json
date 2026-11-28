@@ -1,0 +1,21 @@
+{
+  "theme": "darkroom",
+  "look": "kodak-500t",
+  "font": "serif",
+  "image": "assets/rick-rubin-clean.jpg",
+  "frame_time": 35.08,
+  "start_time": 23.12,
+  "end_time": 48.04,
+  "show": "Huberman Lab",
+  "episode": "Archive",
+  "speaker": "Rick Rubin",
+  "speaker_role": "Record Producer · The Creative Act",
+  "lines": [
+    "~休伯曼说，创造力很难捕捉。~",
+    "里克把创意比作==一片云==——",
+    "此刻看见一种形状，下一刻它可能已经改变，",
+    "再晚一些，==甚至会消失==。"
+  ],
+  "en_subtitle": "“Look at it one moment, it looks a certain way; look back, it’s changed — or vanished.”",
+  "output": "rick-rubin-darkroom.png"
+}

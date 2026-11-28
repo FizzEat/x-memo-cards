@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "x-memo-cards"
-version = "0.1.0"
-description = "High-density 2-page X (Twitter) memo & video takeaway card generator optimized for dwell time and bookmarks."
+version = "0.2.0"
+description = "All-in-one X & interview visual suite: High-density 2-page X Memo Cards + Cinema Interview Posters (Criterion Darkroom & A24 Full-Bleed)."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
@@ -14,6 +14,7 @@ dependencies = [
 
 [project.scripts]
 x-memo = "x_memo.cli:main"
+cinema-poster = "cinema_poster.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["x_memo*"]
+include = ["x_memo*", "cinema_poster*"]
